@@ -22,3 +22,4 @@ A Power BI dashboard built from an e-commerce dataset with 51,290 order rows fro
 ## Files
 - `ecommerce-sales-dashboard.pbix`: the Power BI file
 - `01-overview.png`, `02-products-discounts.png`, `03-returns-shipping.png`: screenshots of each page
+- `ECOMM DATA.xlsx`: the source data
